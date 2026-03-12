@@ -15,7 +15,7 @@ public class MainClient {
             InetAddress serverAddress = InetAddress.getByName("localhost");
 
             byte[] buffer = new byte[512];
-            String messaggioOut = "ciao";
+            String messaggioOut = "ciaoo";
 
             dPacket = new DatagramPacket(messaggioOut.getBytes(), messaggioOut.length(), serverAddress, portaServer);
             dSocket.send(dPacket);
